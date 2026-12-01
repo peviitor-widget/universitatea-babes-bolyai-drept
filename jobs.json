@@ -12,10 +12,45 @@
     "status": "scraped",
     "tags": [
       "Redactare contracte",
-      "Consultanță juridică"
+      "Drept comercial"
     ],
     "matchPercentage": 90,
-    "reason": "Consilier juridic pe contracte în construcții, folosește direct redactarea actelor juridice și consultanța juridică, fără cerință de senioritate."
+    "reason": "Rol de consilier juridic pe contracte, cu redactare și analiză de acte juridice, la nivel entry/mid potrivit."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
+    "title": "Working Student - Paralegal",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:51:36.822Z",
+    "status": "scraped",
+    "tags": [
+      "Redactare contracte",
+      "Drept comercial"
+    ],
+    "matchPercentage": 90,
+    "reason": "Internship paralegal într-un departament juridic multinațional, potrivit ca domeniu și nivel."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/consilier-juridic-legislatia-muncii",
+    "title": "Consilier Juridic legislația muncii",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-01T16:34:47.358Z",
+    "status": "scraped",
+    "tags": [
+      "dreptul muncii",
+      "legislație"
+    ],
+    "matchPercentage": 86,
+    "reason": "Consilier juridic specializat în legislația muncii, folosește direct competențele de dreptul muncii și analiză a textelor normative."
   },
   {
     "url": "https://jobs.mercedes-benz.com/consilier-juridic-244043-STA0000103",
@@ -28,173 +63,45 @@
     "salary": null,
     "date": "2026-11-29T15:05:46Z",
     "status": "scraped",
-    "tags": [],
-    "matchPercentage": 90,
-    "reason": "Consilier juridic cu redactare și avizare de contracte, analiză legislativă și cunoașterea dreptului muncii, fiscal și civil, la nivel junior/mid."
-  },
-  {
-    "url": "https://fullworkservices.com/joburi/asistent-legal",
-    "title": "Asistent legal",
-    "company": "FULL WORK SERVICES S.R.L.",
-    "location": [
-      "București",
-      "Romania"
+    "tags": [
+      "Redactare contracte",
+      "Analiză normativă"
     ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.555Z",
-    "status": "scraped",
-    "tags": [],
-    "matchPercentage": 85,
-    "reason": "Poziție de asistent legal, domeniu juridic direct și nivel de intrare, deși anunțul oferă foarte puține detalii."
-  },
-  {
-    "url": "https://www.entex.ro/jobs/legal-consultant-internal-lawyer",
-    "title": "LEGAL CONSULTANT/ INTERNAL LAWYER",
-    "company": "ENTEX LOGIC SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.536Z",
-    "status": "scraped",
-    "tags": [],
-    "matchPercentage": 85,
-    "reason": "Consultant juridic/avocat intern într-o echipă tânără, fără cerințe de senioritate și cu paletă largă de sarcini legale."
-  },
-  {
-    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/Geographic-Legal-Counsel-Specialist-with-Italian_R00353055-1",
-    "title": "Geographic Legal Counsel Specialist with Italian",
-    "company": "BESTJOBS RECRUTARE SA",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.111Z",
-    "status": "scraped",
-    "tags": [],
-    "matchPercentage": 80,
-    "reason": "Poziție de legal counsel specialist cu cercetare juridică, analiză de conformitate și execuție de contracte, la nivel specialist/junior-mid."
-  },
-  {
-    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/Customer-Data-Actualization-Analyst-with-German_R00366777",
-    "title": "Customer Data Actualization Analyst with German",
-    "company": "BESTJOBS RECRUTARE SA",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.112Z",
-    "status": "scraped",
-    "tags": [],
     "matchPercentage": 75,
-    "reason": "Analist KYC/AML acceptabil pentru juniori, cu verificare de documente, analiză de conformitate și cercetare în surse publice."
+    "reason": "Rol de consilier juridic direct relevant, dar solicită experiență în domeniul juridic."
   },
   {
-    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-timisoara",
-    "title": "HR Admin Assistant in Timisoara",
-    "company": "ACCACE ACCOUNTING S.R.L.",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.915Z",
-    "status": "scraped",
-    "tags": [
-      "Dreptul muncii",
-      "Contracte"
-    ],
-    "matchPercentage": 68,
-    "reason": "Rol entry-level în administrație HR cu documente de angajare, potrivit parțial cu dreptul muncii."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-admin-assistant",
-    "title": "HR Admin Assistant",
-    "company": "ACCACE OUTSOURCING SRL",
+    "url": "https://globalworker.ro/job/junior-immigration-specialist",
+    "title": "Junior Immigration Specialist",
+    "company": "GLOBALWORKER S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.913Z",
+    "date": "2026-12-01T16:34:47.359Z",
     "status": "scraped",
     "tags": [
-      "Dreptul muncii",
-      "Contracte"
+      "dreptul muncii",
+      "drept internațional privat"
     ],
-    "matchPercentage": 68,
-    "reason": "HR Admin Assistant la nivel de început, cu sarcini de documentare a personalului, relevante parțial pentru dreptul muncii."
+    "matchPercentage": 74,
+    "reason": "Specialist imigrare junior cu studii juridice și 0-3 ani experiență, gestionează dosare de muncă, vize și ședere folosind cunoștințe de drept."
   },
   {
-    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-cluj",
-    "title": "HR Admin Assistant în Cluj",
-    "company": "ACCACE OUTSOURCING SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.913Z",
-    "status": "scraped",
-    "tags": [
-      "Dreptul muncii",
-      "Contracte"
-    ],
-    "matchPercentage": 68,
-    "reason": "Poziție junior în administrație HR, cu documente de angajare, relevantă parțial pentru dreptul muncii."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-bucuresti",
-    "title": "HR Admin Assistant în București (full-time)",
-    "company": "ACCACE OUTSOURCING SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.913Z",
-    "status": "scraped",
-    "tags": [
-      "Dreptul muncii",
-      "Contracte"
-    ],
-    "matchPercentage": 68,
-    "reason": "Gestionează documente de angajare, implicând parțial dreptul muncii, la nivel entry-level."
-  },
-  {
-    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/HR-Generalist-with-German_R00328951-1",
-    "title": "HR Generalist with German",
-    "company": "BESTJOBS RECRUTARE SA",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.111Z",
-    "status": "scraped",
-    "tags": [
-      "Dreptul muncii",
-      "Contracte"
-    ],
-    "matchPercentage": 65,
-    "reason": "HR Generalist cu responsabilități administrative și documentație de personal, relevant parțial pentru dreptul muncii."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-assistant",
-    "title": "HR Assistant",
-    "company": "ACCACE OUTSOURCING SRL",
+    "url": "https://www.accace.ro/jobs/junior-tax-consultant",
+    "title": "Junior Tax Consultant",
+    "company": "ACCACE SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.913Z",
+    "date": "2026-12-01T16:34:47.358Z",
     "status": "scraped",
     "tags": [
-      "Dreptul muncii"
+      "drept fiscal",
+      "contencios fiscal"
     ],
-    "matchPercentage": 62,
-    "reason": "HR Assistant axat pe recrutare și sarcini HR adulte, cu legătură parțială cu dreptul muncii."
+    "matchPercentage": 66,
+    "reason": "Consultant fiscal junior pentru studenți/absolvenți, valorifică parțial competențele de drept fiscal și financiar."
   }
 ]
