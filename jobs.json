@@ -1,75 +1,21 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
-    "title": "Working Student - Paralegal",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.entex.ro/jobs/legal-consultant-internal-lawyer",
+    "title": "LEGAL CONSULTANT/ INTERNAL LAWYER",
+    "company": "ENTEX LOGIC SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:31.988Z",
     "status": "scraped",
     "tags": [
-      "Analiză normativă",
-      "Redactare acte"
+      "consultanță juridică",
+      "redactare contracte"
     ],
-    "matchPercentage": 95,
-    "reason": "Rol de paralegal/intern juridic, potrivit direct pentru student la drept, cu sarcini de suport juridic într-un mediu corporativ."
-  },
-  {
-    "url": "https://apply.workable.com/j/53493DD9A2",
-    "title": "Contract Specialist",
-    "company": "NUVEI SERVICES ROMANIA S.R.L.",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T02:00:52.294Z",
-    "status": "scraped",
-    "tags": [
-      "contracte",
-      "drept comercial"
-    ],
-    "matchPercentage": 85,
-    "reason": "Contract Specialist, redactare și gestionare contracte în fintech, folosește direct competențele juridice."
-  },
-  {
-    "url": "https://jobs.mercedes-benz.com/consilier-juridic-244043-STA0000103",
-    "title": "Consilier Juridic",
-    "company": "STAR ASSEMBLY SRL",
-    "location": [
-      "Sebeș",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T15:05:46Z",
-    "status": "scraped",
-    "tags": [
-      "Redactare contracte",
-      "Dreptul muncii"
-    ],
-    "matchPercentage": 85,
-    "reason": "Rolul de consilier juridic implică redactarea și avizarea contractelor, analiza actelor și cunoașterea legislației muncii, civile și fiscale, la nivel neconducător, cu experiență generică, nu una îndelungată."
-  },
-  {
-    "url": "https://www.erbasu.ro/job/consilier-juridic-contracte",
-    "title": "CONSILIER JURIDIC (CONTRACTE) - Construcții Erbașu",
-    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.548Z",
-    "status": "scraped",
-    "tags": [
-      "contracte",
-      "drept imobiliar"
-    ],
-    "matchPercentage": 82,
-    "reason": "Consilier juridic pe contracte în construcții, folosește direct analiza și redactarea contractelor."
+    "matchPercentage": 88,
+    "reason": "Consilier juridic intern cu atribuții directe de consultanță și redactare acte juridice."
   },
   {
     "url": "https://www.accace.ro/jobs/consilier-juridic-legislatia-muncii",
@@ -79,31 +25,47 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-01T16:34:47.358Z",
+    "date": "2026-12-03T17:59:32.034Z",
     "status": "scraped",
     "tags": [
       "Dreptul muncii",
       "Consultanță juridică"
     ],
-    "matchPercentage": 78,
-    "reason": "Rol juridic direct în legislația muncii, dar nivelul de experiență nu este specificat explicit."
+    "matchPercentage": 85,
+    "reason": "Consilier juridic specializat pe legislația muncii, potrivire directă cu dreptul muncii și consultanța juridică."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Regulatory-Compliance-Specialist_REQ0426_0036949",
-    "title": "Regulatory Compliance Specialist",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://globalworker.ro/job/junior-immigration-specialist",
+    "title": "Junior Immigration Specialist",
+    "company": "GLOBALWORKER S.R.L.",
     "location": [
-      "București",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T12:00:55.239Z",
+    "date": "2026-12-03T17:59:32.037Z",
     "status": "scraped",
     "tags": [
-      "reglementare",
-      "compliance"
+      "Drept administrativ",
+      "Dreptul muncii"
     ],
-    "matchPercentage": 64,
-    "reason": "Specialist compliance reglementar, analizează cerințe de reglementare, potrivire parțială pe conformitate."
+    "matchPercentage": 82,
+    "reason": "Specialist imigrare cu studii juridice, 0-3 ani experiență, gestionează avize, vize și dosare administrative."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/junior-tax-consultant",
+    "title": "Junior Tax Consultant",
+    "company": "ACCACE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.034Z",
+    "status": "scraped",
+    "tags": [
+      "Contencios fiscal",
+      "Legislație fiscală"
+    ],
+    "matchPercentage": 62,
+    "reason": "Consultant fiscal junior pentru studenți/absolvenți, potrivire parțială prin dreptul finanțelor publice și fiscal."
   }
 ]
