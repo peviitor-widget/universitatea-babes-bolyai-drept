@@ -1,21 +1,39 @@
 [
   {
-    "url": "https://www.entex.ro/jobs/legal-consultant-internal-lawyer",
-    "title": "LEGAL CONSULTANT/ INTERNAL LAWYER",
-    "company": "ENTEX LOGIC SRL",
+    "url": "https://jobs.mercedes-benz.com/consilier-juridic-244043-STA0000103",
+    "title": "Consilier Juridic",
+    "company": "STAR ASSEMBLY SRL",
+    "location": [
+      "Sebeș",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:22:02Z",
+    "status": "scraped",
+    "tags": [
+      "Redactare contracte",
+      "Dreptul muncii"
+    ],
+    "matchPercentage": 92,
+    "reason": "Consilier juridic cu redactare/verificare contracte, avizare acte și legislație muncii, fiscală și civilă, potrivire directă pe competențele de drept."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
+    "title": "Working Student - Paralegal",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.988Z",
+    "date": "2026-12-04T14:35:34.203Z",
     "status": "scraped",
     "tags": [
-      "consultanță juridică",
-      "redactare contracte"
+      "analiză normativă",
+      "redactare acte"
     ],
     "matchPercentage": 88,
-    "reason": "Consilier juridic intern cu atribuții directe de consultanță și redactare acte juridice."
+    "reason": "Internship paralegal într-un departament juridic multinational, aplică direct analiza normativă și redactarea de acte."
   },
   {
     "url": "https://www.accace.ro/jobs/consilier-juridic-legislatia-muncii",
@@ -28,32 +46,104 @@
     "date": "2026-12-03T17:59:32.034Z",
     "status": "scraped",
     "tags": [
-      "Dreptul muncii",
-      "Consultanță juridică"
+      "dreptul muncii",
+      "analiză normativă"
     ],
-    "matchPercentage": 85,
-    "reason": "Consilier juridic specializat pe legislația muncii, potrivire directă cu dreptul muncii și consultanța juridică."
+    "matchPercentage": 82,
+    "reason": "Consilier juridic pe legislația muncii, aplică direct dreptul muncii și analiza normativă."
   },
   {
-    "url": "https://globalworker.ro/job/junior-immigration-specialist",
-    "title": "Junior Immigration Specialist",
-    "company": "GLOBALWORKER S.R.L.",
+    "url": "https://apply.workable.com/j/53493DD9A2",
+    "title": "Contract Specialist",
+    "company": "NUVEI SERVICES ROMANIA S.R.L.",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:40:23.497Z",
+    "status": "scraped",
+    "tags": [
+      "Drept comercial",
+      "Redactare contracte"
+    ],
+    "matchPercentage": 80,
+    "reason": "Rol de contract specialist axat pe analiza și gestionarea contractelor comerciale, potrivit pentru drept comercial."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Regulatory-Compliance-Specialist_REQ0426_0036949",
+    "title": "Regulatory Compliance Specialist",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T06:42:31.970Z",
+    "status": "scraped",
+    "tags": [
+      "Compliance",
+      "Reglementare"
+    ],
+    "matchPercentage": 78,
+    "reason": "Rol de conformitate reglementară cu analiză de reglementări și gap analysis, potrivit pentru compliance."
+  },
+  {
+    "url": "https://scandia.ro/joburi/expert-achizitii-publice",
+    "title": "Expert Achizitii Publice",
+    "company": "SCANDIA FOOD SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.037Z",
+    "date": "2026-12-03T17:59:31.828Z",
     "status": "scraped",
     "tags": [
-      "Drept administrativ",
-      "Dreptul muncii"
+      "achizitii publice",
+      "drept administrativ"
     ],
-    "matchPercentage": 82,
-    "reason": "Specialist imigrare cu studii juridice, 0-3 ani experiență, gestionează avize, vize și dosare administrative."
+    "matchPercentage": 65,
+    "reason": "Expert achizitii publice implica analiza normativa si proceduri reglementate, apropiate de dreptul administrativ si comercial."
   },
   {
-    "url": "https://www.accace.ro/jobs/junior-tax-consultant",
-    "title": "Junior Tax Consultant",
+    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-bucuresti",
+    "title": "HR Admin Assistant în București (full-time)",
+    "company": "ACCACE SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.035Z",
+    "status": "scraped",
+    "tags": [
+      "dreptul muncii",
+      "resurse umane"
+    ],
+    "matchPercentage": 62,
+    "reason": "Asistent HR admin entry-level gestioneaza documente de angajare, valorificand partial cunostintele de dreptul muncii."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-timisoara",
+    "title": "HR Admin Assistant in Timisoara",
+    "company": "ACCACE SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.035Z",
+    "status": "scraped",
+    "tags": [
+      "dreptul muncii",
+      "resurse umane"
+    ],
+    "matchPercentage": 62,
+    "reason": "Asistent HR admin entry-level gestioneaza documente de angajare, valorificand partial cunostintele de dreptul muncii."
+  },
+  {
+    "url": "https://www.accace.ro/jobs/hr-and-payroll-outsourcing-specialist",
+    "title": "HR and Payroll Outsourcing Specialist",
     "company": "ACCACE SRL",
     "location": [
       "România"
@@ -62,10 +152,10 @@
     "date": "2026-12-03T17:59:32.034Z",
     "status": "scraped",
     "tags": [
-      "Contencios fiscal",
-      "Legislație fiscală"
+      "dreptul muncii",
+      "salarizare"
     ],
-    "matchPercentage": 62,
-    "reason": "Consultant fiscal junior pentru studenți/absolvenți, potrivire parțială prin dreptul finanțelor publice și fiscal."
+    "matchPercentage": 60,
+    "reason": "Specialist HR si payroll presupune conformitate cu legislatia muncii si documentatie de personal, potrivire partiala."
   }
 ]
