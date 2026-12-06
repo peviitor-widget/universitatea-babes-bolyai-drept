@@ -12,10 +12,10 @@
     "status": "scraped",
     "tags": [
       "Redactare contracte",
-      "Dreptul muncii"
+      "Consultanță juridică"
     ],
     "matchPercentage": 92,
-    "reason": "Consilier juridic cu redactare/verificare contracte, avizare acte și legislație muncii, fiscală și civilă, potrivire directă pe competențele de drept."
+    "reason": "Rol de consilier juridic cu redactare/avizare contracte și consultanță juridică, potrivit profilului de drept."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
@@ -26,31 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:35:34.203Z",
+    "date": "2026-12-05T15:26:02.787Z",
     "status": "scraped",
     "tags": [
-      "analiză normativă",
-      "redactare acte"
+      "Asistență juridică",
+      "Dreptul afacerilor"
     ],
-    "matchPercentage": 88,
-    "reason": "Internship paralegal într-un departament juridic multinational, aplică direct analiza normativă și redactarea de acte."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/consilier-juridic-legislatia-muncii",
-    "title": "Consilier Juridic legislația muncii",
-    "company": "ACCACE SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.034Z",
-    "status": "scraped",
-    "tags": [
-      "dreptul muncii",
-      "analiză normativă"
-    ],
-    "matchPercentage": 82,
-    "reason": "Consilier juridic pe legislația muncii, aplică direct dreptul muncii și analiza normativă."
+    "matchPercentage": 92,
+    "reason": "Internship de paralegal în echipa juridică Bosch, cu sarcini directe de asistență juridică și dreptul afacerilor."
   },
   {
     "url": "https://apply.workable.com/j/53493DD9A2",
@@ -61,101 +44,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:40:23.497Z",
+    "date": "2026-12-05T15:29:04.226Z",
     "status": "scraped",
     "tags": [
-      "Drept comercial",
-      "Redactare contracte"
+      "Redactare contracte",
+      "Drept comercial"
     ],
-    "matchPercentage": 80,
-    "reason": "Rol de contract specialist axat pe analiza și gestionarea contractelor comerciale, potrivit pentru drept comercial."
+    "matchPercentage": 72,
+    "reason": "Rol de Contract Specialist axat pe contracte comerciale, potrivit dreptului afacerilor și nivelului entry/mid."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Regulatory-Compliance-Specialist_REQ0426_0036949",
-    "title": "Regulatory Compliance Specialist",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://www.romania.bnpparibas.com/en/jobs/charge-de-controle-operationnel-permanent-2/",
+    "title": "Chargé de Contrôle Opérationnel Permanent",
+    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T06:42:31.970Z",
+    "date": "2026-12-05T15:23:29.972Z",
     "status": "scraped",
     "tags": [
-      "Compliance",
-      "Reglementare"
-    ],
-    "matchPercentage": 78,
-    "reason": "Rol de conformitate reglementară cu analiză de reglementări și gap analysis, potrivit pentru compliance."
-  },
-  {
-    "url": "https://scandia.ro/joburi/expert-achizitii-publice",
-    "title": "Expert Achizitii Publice",
-    "company": "SCANDIA FOOD SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.828Z",
-    "status": "scraped",
-    "tags": [
-      "achizitii publice",
-      "drept administrativ"
-    ],
-    "matchPercentage": 65,
-    "reason": "Expert achizitii publice implica analiza normativa si proceduri reglementate, apropiate de dreptul administrativ si comercial."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-bucuresti",
-    "title": "HR Admin Assistant în București (full-time)",
-    "company": "ACCACE SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.035Z",
-    "status": "scraped",
-    "tags": [
-      "dreptul muncii",
-      "resurse umane"
+      "compliance",
+      "reglementare"
     ],
     "matchPercentage": 62,
-    "reason": "Asistent HR admin entry-level gestioneaza documente de angajare, valorificand partial cunostintele de dreptul muncii."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-admin-assistant-in-timisoara",
-    "title": "HR Admin Assistant in Timisoara",
-    "company": "ACCACE SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.035Z",
-    "status": "scraped",
-    "tags": [
-      "dreptul muncii",
-      "resurse umane"
-    ],
-    "matchPercentage": 62,
-    "reason": "Asistent HR admin entry-level gestioneaza documente de angajare, valorificand partial cunostintele de dreptul muncii."
-  },
-  {
-    "url": "https://www.accace.ro/jobs/hr-and-payroll-outsourcing-specialist",
-    "title": "HR and Payroll Outsourcing Specialist",
-    "company": "ACCACE SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.034Z",
-    "status": "scraped",
-    "tags": [
-      "dreptul muncii",
-      "salarizare"
-    ],
-    "matchPercentage": 60,
-    "reason": "Specialist HR si payroll presupune conformitate cu legislatia muncii si documentatie de personal, potrivire partiala."
+    "reason": "Rol de control permanent/compliance bancar ce valorifică parțial cunoștințele de reglementare și terminologia juridică franceză, la un nivel adecvat."
   }
 ]
