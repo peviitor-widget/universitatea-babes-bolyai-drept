@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
+    "title": "Working Student - Paralegal",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:28:18.524Z",
+    "status": "scraped",
+    "tags": [
+      "Asistență juridică",
+      "Redactare acte"
+    ],
+    "matchPercentage": 95,
+    "reason": "Rol de working student paralegal în echipă juridică, potrivit direct pentru student la drept."
+  },
+  {
+    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Regulatory-Compliance-Specialist_REQ0426_0036949",
+    "title": "Regulatory Compliance Specialist",
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:31:44.359Z",
+    "status": "scraped",
+    "tags": [
+      "Compliance",
+      "Analiză normativă"
+    ],
+    "matchPercentage": 82,
+    "reason": "Rol de compliance regulatoriu direct relevant pentru analiză normativă și conformitate, cu nivel de specialist potențial potrivit."
+  },
+  {
     "url": "https://jobs.mercedes-benz.com/consilier-juridic-244043-STA0000103",
     "title": "Consilier Juridic",
     "company": "STAR ASSEMBLY SRL",
@@ -12,28 +48,10 @@
     "status": "scraped",
     "tags": [
       "Redactare contracte",
-      "Consultanță juridică"
+      "Analiză normative"
     ],
-    "matchPercentage": 92,
-    "reason": "Rol de consilier juridic cu redactare/avizare contracte și consultanță juridică, potrivit profilului de drept."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
-    "title": "Working Student - Paralegal",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.787Z",
-    "status": "scraped",
-    "tags": [
-      "Asistență juridică",
-      "Dreptul afacerilor"
-    ],
-    "matchPercentage": 92,
-    "reason": "Internship de paralegal în echipa juridică Bosch, cu sarcini directe de asistență juridică și dreptul afacerilor."
+    "matchPercentage": 78,
+    "reason": "Rol juridic direct (contracte, avizare acte, legislație muncii/civilă/fiscală), potrivit pentru absolvent/student avansat, deși cere experiență juridică nespecificată."
   },
   {
     "url": "https://apply.workable.com/j/53493DD9A2",
@@ -44,31 +62,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:29:04.226Z",
+    "date": "2026-12-06T15:31:46.869Z",
     "status": "scraped",
     "tags": [
-      "Redactare contracte",
+      "Contracte",
       "Drept comercial"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol de Contract Specialist axat pe contracte comerciale, potrivit dreptului afacerilor și nivelului entry/mid."
-  },
-  {
-    "url": "https://www.romania.bnpparibas.com/en/jobs/charge-de-controle-operationnel-permanent-2/",
-    "title": "Chargé de Contrôle Opérationnel Permanent",
-    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:23:29.972Z",
-    "status": "scraped",
-    "tags": [
-      "compliance",
-      "reglementare"
-    ],
-    "matchPercentage": 62,
-    "reason": "Rol de control permanent/compliance bancar ce valorifică parțial cunoștințele de reglementare și terminologia juridică franceză, la un nivel adecvat."
+    "matchPercentage": 78,
+    "reason": "Rol de specialist contracte relevant pentru redactarea și analiza contractelor, dar nivelul de experiență nu este clar specificat."
   }
 ]
