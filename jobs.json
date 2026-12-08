@@ -8,32 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "Asistență juridică",
-      "Redactare acte"
+      "redactare acte",
+      "analiză normativă"
     ],
-    "matchPercentage": 95,
-    "reason": "Rol de working student paralegal în echipă juridică, potrivit direct pentru student la drept."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Regulatory-Compliance-Specialist_REQ0426_0036949",
-    "title": "Regulatory Compliance Specialist",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:31:44.359Z",
-    "status": "scraped",
-    "tags": [
-      "Compliance",
-      "Analiză normativă"
-    ],
-    "matchPercentage": 82,
-    "reason": "Rol de compliance regulatoriu direct relevant pentru analiză normativă și conformitate, cu nivel de specialist potențial potrivit."
+    "matchPercentage": 92,
+    "reason": "Poziție de Working Student - Paralegal în echipă juridică, potrivită direct pentru student la drept (suport juridic, nivel entry)."
   },
   {
     "url": "https://jobs.mercedes-benz.com/consilier-juridic-244043-STA0000103",
@@ -47,28 +29,10 @@
     "date": "2026-12-04T14:22:02Z",
     "status": "scraped",
     "tags": [
-      "Redactare contracte",
-      "Analiză normative"
+      "redactare contracte",
+      "drept comercial"
     ],
-    "matchPercentage": 78,
-    "reason": "Rol juridic direct (contracte, avizare acte, legislație muncii/civilă/fiscală), potrivit pentru absolvent/student avansat, deși cere experiență juridică nespecificată."
-  },
-  {
-    "url": "https://apply.workable.com/j/53493DD9A2",
-    "title": "Contract Specialist",
-    "company": "NUVEI SERVICES ROMANIA S.R.L.",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:31:46.869Z",
-    "status": "scraped",
-    "tags": [
-      "Contracte",
-      "Drept comercial"
-    ],
-    "matchPercentage": 78,
-    "reason": "Rol de specialist contracte relevant pentru redactarea și analiza contractelor, dar nivelul de experiență nu este clar specificat."
+    "matchPercentage": 85,
+    "reason": "Consilier juridic cu redactare/avizare contracte si asistenta juridica, potrivire directa pe competentele de drept civil si comercial."
   }
 ]
