@@ -8,14 +8,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T20:23:17.471Z",
     "status": "scraped",
     "tags": [
-      "drept comercial",
-      "redactare contracte"
+      "Cercetare juridică",
+      "Redactare acte"
     ],
     "matchPercentage": 92,
-    "reason": "Internship de paralegal într-un departament juridic corporativ, cu sarcini directe de drept comercial și redactare de acte."
+    "reason": "Poziție de working student paralegal în echipă juridică multinațională; implică direct suport juridic și este potrivită pentru student/entry."
+  },
+  {
+    "url": "https://jobs.mercedes-benz.com/consilier-juridic-244043-STA0000103",
+    "title": "Consilier Juridic",
+    "company": "STAR ASSEMBLY SRL",
+    "location": [
+      "Sebeș",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:22:02Z",
+    "status": "scraped",
+    "tags": [
+      "redactare contracte",
+      "analiza legislatie"
+    ],
+    "matchPercentage": 88,
+    "reason": "Redactare și avizare contracte, analiză legislativă și asistență juridică folosesc direct competențele de drept."
   },
   {
     "url": "https://apply.workable.com/j/53493DD9A2",
@@ -26,49 +44,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T18:04:25.896Z",
+    "date": "2026-12-09T20:34:40.048Z",
     "status": "scraped",
     "tags": [
-      "redactare contracte",
-      "drept comercial"
+      "drept comercial",
+      "redactare contracte"
     ],
-    "matchPercentage": 88,
-    "reason": "Specialist contracte cu redactare și revizuire de contracte comerciale, potrivire directă pe drept comercial."
-  },
-  {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Regulatory-Compliance-Specialist_REQ0426_0036949",
-    "title": "Regulatory Compliance Specialist",
-    "company": "FINASTRA ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T18:04:36.532Z",
-    "status": "scraped",
-    "tags": [
-      "conformitate",
-      "analiză normativă"
-    ],
-    "matchPercentage": 65,
-    "reason": "Rol de conformitate/reglementare care implică analiza obligațiilor normative, parțial relevant, deși orientat spre control intern și audit."
-  },
-  {
-    "url": "https://www.romania.bnpparibas.com/en/jobs/charge-de-controle-operationnel-permanent-2/",
-    "title": "Chargé de Contrôle Opérationnel Permanent",
-    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:53:59.253Z",
-    "status": "scraped",
-    "tags": [
-      "compliance",
-      "reglementare"
-    ],
-    "matchPercentage": 62,
-    "reason": "Control permanent risc/compliance cu noțiuni de reglementare și audit, potrivire parțială pe conformitate."
+    "matchPercentage": 80,
+    "reason": "Specialist contracte în fintech, cu redactare și administrare de contracte comerciale, potrivit dreptului afacerilor."
   }
 ]
