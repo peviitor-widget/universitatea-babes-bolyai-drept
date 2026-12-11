@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "Cercetare juridică",
-      "Redactare acte"
+      "Redactare acte",
+      "Drept comercial"
     ],
     "matchPercentage": 92,
-    "reason": "Poziție de working student paralegal în echipă juridică multinațională; implică direct suport juridic și este potrivită pentru student/entry."
+    "reason": "Rol de paralegal în echipă juridică multinațională, potrivit pentru student/working student cu sarcini juridice directe."
   },
   {
     "url": "https://jobs.mercedes-benz.com/consilier-juridic-244043-STA0000103",
@@ -29,11 +29,11 @@
     "date": "2026-12-04T14:22:02Z",
     "status": "scraped",
     "tags": [
-      "redactare contracte",
-      "analiza legislatie"
+      "Redactare contracte",
+      "Analiza normativa"
     ],
     "matchPercentage": 88,
-    "reason": "Redactare și avizare contracte, analiză legislativă și asistență juridică folosesc direct competențele de drept."
+    "reason": "Post juridic entry-level cu redactare si avizare de contracte, analiza de acte si asistenta juridica, folosind direct competentele de specialitate."
   },
   {
     "url": "https://apply.workable.com/j/53493DD9A2",
@@ -44,13 +44,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:34:40.048Z",
+    "date": "2026-12-10T22:23:13.017Z",
     "status": "scraped",
     "tags": [
-      "drept comercial",
-      "redactare contracte"
+      "Redactare contracte",
+      "Drept comercial"
     ],
-    "matchPercentage": 80,
-    "reason": "Specialist contracte în fintech, cu redactare și administrare de contracte comerciale, potrivit dreptului afacerilor."
+    "matchPercentage": 74,
+    "reason": "Rol de contract specialist cu relevanță pentru redactare/analiză contractuală; nivelul de specialist poate fi la limită, dar domeniul este potrivit."
   }
 ]
